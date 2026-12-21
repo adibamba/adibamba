@@ -4,11 +4,11 @@
 
 <p align="center">
   <b>Secure, automated cloud systems on Azure and Microsoft 365, with a scientific-computing edge.</b><br>
-  📍 Rome, Italy &nbsp;·&nbsp; 🎓 MSc Mathematical Engineering (Scientific Computing & Applications), University of L'Aquila
+  📍 L'Aquila, Italy &nbsp;·&nbsp; 🎓 MSc Mathematical Engineering (Scientific Computing & Applications), University of L'Aquila
 </p>
 
 <p align="center">
-  <a href="https://www.abdoulieajallow.engineer"><img src="https://img.shields.io/badge/Portfolio-abdoulieajallow.engineer-29ABE2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://aajallow.live"><img src="https://img.shields.io/badge/Portfolio-aajallow.live-29ABE2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://linkedin.com/in/abdoulie-a-j-339ba4226"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:adi13218005155@outlook.com"><img src="https://img.shields.io/badge/Email-Contact-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" /></a>
 </p>
