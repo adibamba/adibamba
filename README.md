@@ -37,8 +37,8 @@ When a surveillance camera's scene changes (night, fog, blur), should it learn o
 the cloud? I built the system end to end and measured it on real hardware: a Raspberry Pi 5 with a USB power meter
 as the camera, and a FastAPI backpropagation server on an Azure VM as the cloud.
 
-<a href="https://youtu.be/p5i9g0xHkQ0">
-  <img src="https://raw.githubusercontent.com/adibamba/adaptive-edge-vision-thesis/main/docs/video_thumbnail.jpg" width="640" alt="Watch the 5-minute thesis video on YouTube" />
+<a href="https://youtu.be/xBufMvoy9_U">
+  <img src="https://raw.githubusercontent.com/adibamba/adaptive-edge-vision-thesis/main/docs/video_thumbnail.jpg" width="640" alt="Watch the 8-minute thesis video on YouTube" />
 </a>
 
 - **Measured on the Pi 5:** one local learning step costs **3.6 mJ**; the same step through the cloud costs the Pi
